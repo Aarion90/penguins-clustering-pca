@@ -10,115 +10,25 @@
   <rect width="1200" height="320" fill="url(#dots)"/>
   <circle cx="970" cy="160.0" r="230" fill="url(#glow)"><animate attributeName="r" values="210;245;210" dur="6s" repeatCount="indefinite"/></circle>
   <rect x="0" y="0" width="10" height="320" fill="#59A14F"/>
-  <g transform="translate(760,0)"><circle cx="120" cy="120" r="72" fill="#4C9BE8" opacity="0.13"/><circle cx="120" cy="120" r="72" fill="none" stroke="#4C9BE8" stroke-width="3" stroke-dasharray="10 9"><animateTransform attributeName="transform" type="rotate" from="0 120 120" to="360 120 120" dur="18s" repeatCount="indefinite"/></circle><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="0.0s" repeatCount="indefinite"/>
-  <g transform="translate(92,128) scale(0.9)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#4C9BE8"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="0.25s" repeatCount="indefinite"/>
-  <g transform="translate(146,132) scale(0.85)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#4C9BE8"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
-  <g transform="translate(120,110) scale(1.0)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#4C9BE8"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><text x="120" y="40" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#4C9BE8">cluster 1</text><circle cx="310" cy="105" r="72" fill="#F28E2B" opacity="0.13"/><circle cx="310" cy="105" r="72" fill="none" stroke="#F28E2B" stroke-width="3" stroke-dasharray="10 9"><animateTransform attributeName="transform" type="rotate" from="0 310 105" to="-360 310 105" dur="18s" repeatCount="indefinite"/></circle><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="0.75s" repeatCount="indefinite"/>
-  <g transform="translate(282,113) scale(0.9)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#F28E2B"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="1.0s" repeatCount="indefinite"/>
-  <g transform="translate(336,117) scale(0.85)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#F28E2B"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="1.25s" repeatCount="indefinite"/>
-  <g transform="translate(310,95) scale(1.0)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#F28E2B"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><text x="310" y="25" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#F28E2B">cluster 2</text><circle cx="215" cy="235" r="72" fill="#59A14F" opacity="0.13"/><circle cx="215" cy="235" r="72" fill="none" stroke="#59A14F" stroke-width="3" stroke-dasharray="10 9"><animateTransform attributeName="transform" type="rotate" from="0 215 235" to="360 215 235" dur="18s" repeatCount="indefinite"/></circle><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="1.5s" repeatCount="indefinite"/>
-  <g transform="translate(187,243) scale(0.9)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#59A14F"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="1.75s" repeatCount="indefinite"/>
-  <g transform="translate(241,247) scale(0.85)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#59A14F"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="1.6s" begin="2.0s" repeatCount="indefinite"/>
-  <g transform="translate(215,225) scale(1.0)">
-    <ellipse cx="0" cy="0" rx="20" ry="28" fill="#0E141B"/>
-    <ellipse cx="0" cy="6" rx="13" ry="20" fill="#F4F7FA"/>
-    <circle cx="0" cy="-22" r="14" fill="#0E141B"/>
-    <circle cx="-5" cy="-24" r="3" fill="#fff"/><circle cx="5" cy="-24" r="3" fill="#fff"/>
-    <circle cx="-5" cy="-24" r="1.4" fill="#0E141B"/><circle cx="5" cy="-24" r="1.4" fill="#0E141B"/>
-    <path d="M-4 -18 L4 -18 L0 -12 Z" fill="#FFA62B"/>
-    <path d="M-12 -10 Q0 -4 12 -10 L12 -6 Q0 0 -12 -6 Z" fill="#59A14F"/>
-    <ellipse cx="-8" cy="27" rx="7" ry="3" fill="#FFA62B"/><ellipse cx="8" cy="27" rx="7" ry="3" fill="#FFA62B"/>
-    <path d="M-20 -4 Q-30 10 -22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-    <path d="M20 -4 Q30 10 22 18" stroke="#0E141B" stroke-width="6" fill="none" stroke-linecap="round"/>
-  </g></g><text x="327" y="239" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#59A14F">cluster 3</text></g>
+  <g transform="translate(760,0)"><g opacity="0.28" stroke="#C9D6E8" stroke-width="1.5">
+    <line x1="10" y1="290" x2="420" y2="40"/><line x1="120" y1="20" x2="300" y2="310"/></g>
+  <text x="400" y="62" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#C9D6E8" opacity="0.6">PC1</text>
+  <text x="104" y="34" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#C9D6E8" opacity="0.6">PC2</text><ellipse cx="115" cy="112" rx="59" ry="40" transform="rotate(-25 115 112)" fill="#4C9BE8" fill-opacity="0.07" stroke="#4C9BE8" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"><animate attributeName="opacity" values="0;0;0.75;0.75;0" keyTimes="0;0.45;0.55;0.92;1" dur="6s" repeatCount="indefinite"/></ellipse><g fill="#4C9BE8"><animate attributeName="fill" values="#8A97AB;#8A97AB;#4C9BE8;#4C9BE8;#8A97AB" keyTimes="0;0.4;0.5;0.92;1" dur="6s" repeatCount="indefinite"/><circle cx="136" cy="121" r="3.6"/><circle cx="97" cy="109" r="3.6"/><circle cx="131" cy="129" r="3.6"/><circle cx="117" cy="96" r="3.6"/><circle cx="102" cy="118" r="3.6"/><circle cx="132" cy="104" r="3.6"/><circle cx="108" cy="113" r="3.6"/><circle cx="115" cy="102" r="3.6"/><circle cx="117" cy="115" r="3.6"/><circle cx="144" cy="98" r="3.6"/><circle cx="127" cy="93" r="3.6"/><circle cx="132" cy="107" r="3.6"/><circle cx="106" cy="116" r="3.6"/><circle cx="130" cy="101" r="3.6"/><circle cx="142" cy="121" r="3.6"/><circle cx="153" cy="117" r="3.6"/><circle cx="95" cy="126" r="3.6"/><circle cx="109" cy="128" r="3.6"/><circle cx="118" cy="114" r="3.6"/><circle cx="121" cy="102" r="3.6"/><circle cx="114" cy="103" r="3.6"/><circle cx="150" cy="90" r="3.6"/><circle cx="107" cy="92" r="3.6"/><circle cx="85" cy="115" r="3.6"/></g><ellipse cx="322" cy="98" rx="73" ry="48" transform="rotate(15 322 98)" fill="#F28E2B" fill-opacity="0.07" stroke="#F28E2B" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"><animate attributeName="opacity" values="0;0;0.75;0.75;0" keyTimes="0;0.45;0.55;0.92;1" dur="6s" repeatCount="indefinite"/></ellipse><g fill="#F28E2B"><animate attributeName="fill" values="#8A97AB;#8A97AB;#F28E2B;#F28E2B;#8A97AB" keyTimes="0;0.4;0.5;0.92;1" dur="6s" repeatCount="indefinite"/><circle cx="338" cy="115" r="3.6"/><circle cx="332" cy="91" r="3.6"/><circle cx="369" cy="95" r="3.6"/><circle cx="301" cy="101" r="3.6"/><circle cx="299" cy="97" r="3.6"/><circle cx="345" cy="104" r="3.6"/><circle cx="332" cy="102" r="3.6"/><circle cx="320" cy="48" r="3.6"/><circle cx="295" cy="91" r="3.6"/><circle cx="287" cy="80" r="3.6"/><circle cx="322" cy="120" r="3.6"/><circle cx="293" cy="83" r="3.6"/><circle cx="326" cy="108" r="3.6"/><circle cx="284" cy="117" r="3.6"/><circle cx="300" cy="110" r="3.6"/><circle cx="316" cy="103" r="3.6"/><circle cx="358" cy="119" r="3.6"/><circle cx="330" cy="85" r="3.6"/><circle cx="313" cy="74" r="3.6"/><circle cx="375" cy="88" r="3.6"/><circle cx="257" cy="107" r="3.6"/><circle cx="354" cy="101" r="3.6"/><circle cx="345" cy="92" r="3.6"/><circle cx="307" cy="103" r="3.6"/></g><ellipse cx="222" cy="236" rx="66" ry="44" transform="rotate(-10 222 236)" fill="#7CE38B" fill-opacity="0.07" stroke="#7CE38B" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"><animate attributeName="opacity" values="0;0;0.75;0.75;0" keyTimes="0;0.45;0.55;0.92;1" dur="6s" repeatCount="indefinite"/></ellipse><g fill="#7CE38B"><animate attributeName="fill" values="#8A97AB;#8A97AB;#7CE38B;#7CE38B;#8A97AB" keyTimes="0;0.4;0.5;0.92;1" dur="6s" repeatCount="indefinite"/><circle cx="230" cy="229" r="3.6"/><circle cx="259" cy="240" r="3.6"/><circle cx="223" cy="220" r="3.6"/><circle cx="225" cy="231" r="3.6"/><circle cx="223" cy="248" r="3.6"/><circle cx="211" cy="242" r="3.6"/><circle cx="241" cy="238" r="3.6"/><circle cx="268" cy="204" r="3.6"/><circle cx="219" cy="220" r="3.6"/><circle cx="227" cy="271" r="3.6"/><circle cx="187" cy="239" r="3.6"/><circle cx="237" cy="235" r="3.6"/><circle cx="239" cy="212" r="3.6"/><circle cx="241" cy="220" r="3.6"/><circle cx="198" cy="249" r="3.6"/><circle cx="231" cy="224" r="3.6"/><circle cx="205" cy="237" r="3.6"/><circle cx="222" cy="234" r="3.6"/><circle cx="195" cy="208" r="3.6"/><circle cx="251" cy="234" r="3.6"/><circle cx="192" cy="219" r="3.6"/><circle cx="207" cy="233" r="3.6"/><circle cx="180" cy="263" r="3.6"/><circle cx="231" cy="230" r="3.6"/></g><path d="M60 285 Q90 175 115 112" fill="none" stroke="#4C9BE8" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.5">
+      <animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.1;0.5;0.6" dur="6s" repeatCount="indefinite"/></path>
+  <g><animateTransform attributeName="transform" type="translate" values="-55 173;-25 43;0 0;0 0;-55 173" keyTimes="0;0.2;0.42;0.95;1" dur="6s" repeatCount="indefinite"/>
+    <circle cx="115" cy="112" r="16" fill="none" stroke="#4C9BE8" stroke-width="2" opacity="0.7"><animate attributeName="r" values="12;20;12" dur="1.5s" repeatCount="indefinite"/></circle>
+    <path d="M107 104 L123 120 M123 104 L107 120" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M107 104 L123 120 M123 104 L107 120" stroke="#4C9BE8" stroke-width="2.5" stroke-linecap="round"/></g><path d="M95 265 Q220 160 322 98" fill="none" stroke="#F28E2B" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.5">
+      <animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.1;0.5;0.6" dur="6s" repeatCount="indefinite"/></path>
+  <g><animateTransform attributeName="transform" type="translate" values="-227 167;-102 42;0 0;0 0;-227 167" keyTimes="0;0.2;0.42;0.95;1" dur="6s" repeatCount="indefinite"/>
+    <circle cx="322" cy="98" r="16" fill="none" stroke="#F28E2B" stroke-width="2" opacity="0.7"><animate attributeName="r" values="12;20;12" dur="1.5s" repeatCount="indefinite"/></circle>
+    <path d="M314 90 L330 106 M330 90 L314 106" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M314 90 L330 106 M330 90 L314 106" stroke="#F28E2B" stroke-width="2.5" stroke-linecap="round"/></g><path d="M40 245 Q140 258 222 236" fill="none" stroke="#7CE38B" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.5">
+      <animate attributeName="opacity" values="0;0.6;0.6;0" keyTimes="0;0.1;0.5;0.6" dur="6s" repeatCount="indefinite"/></path>
+  <g><animateTransform attributeName="transform" type="translate" values="-182 9;-82 2;0 0;0 0;-182 9" keyTimes="0;0.2;0.42;0.95;1" dur="6s" repeatCount="indefinite"/>
+    <circle cx="222" cy="236" r="16" fill="none" stroke="#7CE38B" stroke-width="2" opacity="0.7"><animate attributeName="r" values="12;20;12" dur="1.5s" repeatCount="indefinite"/></circle>
+    <path d="M214 228 L230 244 M230 228 L214 244" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M214 228 L230 244 M230 228 L214 244" stroke="#7CE38B" stroke-width="2.5" stroke-linecap="round"/></g><text x="420" y="300" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#C9D6E8">k-means · k = 3</text></g>
   <g><animate attributeName="opacity" from="0" to="1" dur="0.8s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="-30 0" to="0 0" dur="0.8s" fill="freeze"/>
     <text x="58" y="126.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="800" fill="#fff">Penguins: Clustering &amp; PCA</text>
