@@ -1,0 +1,46 @@
+{
+  "n_rows": 342,
+  "explained_variance": [
+    0.688,
+    0.193,
+    0.091,
+    0.027
+  ],
+  "results": [
+    {
+      "method": "Hierarchical (ward) k=3",
+      "silhouette": 0.454,
+      "ARI_vs_species": 0.916
+    },
+    {
+      "method": "Hierarchical (complete) k=3",
+      "silhouette": 0.452,
+      "ARI_vs_species": 0.895
+    },
+    {
+      "method": "K-Means k=3",
+      "silhouette": 0.447,
+      "ARI_vs_species": 0.793
+    },
+    {
+      "method": "DBSCAN eps=0.6 (noise=45)",
+      "silhouette": 0.496,
+      "ARI_vs_species": 0.763
+    },
+    {
+      "method": "K-Means k=3 on PCA (2D)",
+      "silhouette": 0.539,
+      "ARI_vs_species": 0.725
+    },
+    {
+      "method": "K-Means k=2",
+      "silhouette": 0.532,
+      "ARI_vs_species": 0.655
+    },
+    {
+      "method": "Hierarchical (average) k=3",
+      "silhouette": 0.442,
+      "ARI_vs_species": 0.637
+    }
+  ]
+}
